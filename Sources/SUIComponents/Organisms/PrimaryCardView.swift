@@ -42,7 +42,7 @@ extension Components.Organisms {
                 content: {
                     Text(title)
                         .font(.H5.font())
-                        .foregroundColor(.Semantic.cardTitleText)
+                        .foregroundColor(.Semantic.alternativeCardTitleText)
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibility(addTraits: .isHeader)
                     content
