@@ -49,7 +49,7 @@ extension Components.Organisms {
                     VStack(spacing: itemSpacing) {
                         Text(title)
                             .font(.H5.font())
-                            .foregroundColor(.Semantic.alternativeCardTitleText)
+                            .foregroundColor(.Semantic.cardTitleText)
                             .fixedSize(horizontal: false, vertical: true)
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .accessibility(addTraits: .isHeader)

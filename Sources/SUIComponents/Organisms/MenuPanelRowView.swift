@@ -53,7 +53,7 @@ extension Components.Organisms {
                 HStack(spacing: .spacer8) {
                     Text(model.title)
                         .font(.H5.font())
-                        .foregroundColor(.Semantic.cardTitleText)
+                        .foregroundColor(.Semantic.alternativeCardTitleText)
                         .fixedSize(horizontal: false, vertical: true)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .accessibility(addTraits: .isHeader)
