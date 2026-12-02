@@ -414,7 +414,7 @@ extension Components.Organisms.StatusCardView: Examplable {
             Components.Organisms.StatusCardView(
                 icon: Example.Images.maintenance.image,
                 title: "Title",
-                body: "Body",
+                body: AttributedString("Body"),
                 buttonModel: .init(
                     title: "Button Title",
                     style: .secondary(padding: 0),
@@ -432,7 +432,6 @@ extension Components.Organisms.StatusCardView: Examplable {
                 Components.Organisms.StatusCardView(
                     icon: Example.Images.maintenance.image,
                     title: "Service unavailable",
-                    body: "You'll need to try again later.",
                     journeyId: "121212-343434-565656-787878"
                 )
 
@@ -456,7 +455,7 @@ extension Components.Organisms.StatusCardView: Examplable {
                 Components.Organisms.StatusCardView(
                     icon: Example.Images.info.image,
                     title: "Your Help to Save account closed on 21 May 2018",
-                    body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+                    body: AttributedString("Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."),
                     buttonModel: .init(
                         title: "Tell me more",
                         style: .secondary(padding: 0),
@@ -470,8 +469,8 @@ extension Components.Organisms.StatusCardView: Examplable {
                 Components.Organisms.StatusCardView(
                     icon: Example.Images.info.image,
                     title: "You can't access John Smith's information right now",
-                    body: "We have been told that John Smith is deceased so we can't show the information you are expecting.\n\n" +
-                    "If you need to discuss this account, please contact the PAYE helpline.",
+                    body: AttributedString("We have been told that John Smith is deceased so we can't show the information you are expecting.\n\n" +
+                    "If you need to discuss this account, please contact the PAYE helpline."),
                     buttonModel: .init(
                         title: "Call 0300 200 3300",
                         style: .primary(enabled: true),
@@ -511,7 +510,7 @@ extension Components.Organisms.StatusCardView: Examplable {
                 Components.Organisms.StatusCardView(
                     icon: Example.Images.coins.image,
                     title: Example.Text.longerIpsum,
-                    body: Example.Text.longestIpsum,
+                    body: AttributedString(Example.Text.longestIpsum),
                     buttonModel: .init(
                         title: Example.Text.longIpsum,
                         style: .secondary(padding: 0),
