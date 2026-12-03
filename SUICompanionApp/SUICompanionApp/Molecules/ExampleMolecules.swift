@@ -197,7 +197,7 @@ extension Components.Molecules.StatusView: Examplable {
                 model: .init(
                     icon: Example.Images.maintenance.image,
                     title: "Title",
-                    body: "Body"
+                    body: AttributedString("Body")
                 )
             )
         )
@@ -209,7 +209,7 @@ extension Components.Molecules.StatusView: Examplable {
                 model: .init(
                     icon: Example.Images.maintenance.image,
                     title: "Service unavailable",
-                    body: "You'll need to try again later."
+                    body: AttributedString("You'll need to try again later.")
                 )
             ).cardView()
             Components.Molecules.StatusView(
@@ -222,7 +222,7 @@ extension Components.Molecules.StatusView: Examplable {
                 model: .init(
                     icon: Example.Images.coins.image,
                     title: Example.Text.longerIpsum,
-                    body: Example.Text.longestIpsum,
+                    body: AttributedString(Example.Text.longestIpsum),
                     iconTintColor: Color.Semantic.primaryButtonBackground
                 )
             ).cardView()
