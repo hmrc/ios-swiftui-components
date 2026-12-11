@@ -29,7 +29,7 @@ extension Components.Organisms {
     public struct StatusCardView<Content: View>: View {
         let icon: Image
         let title: String
-        let bodyString: String?
+        let bodyString: AttributedString?
         let buttonModel: Components.Molecules.StatusView.Model.ButtonModel?
         let iconTintColor: Color?
         let journeyId: String?
@@ -40,7 +40,7 @@ extension Components.Organisms {
         public init(
             icon: Image,
             title: String,
-            body: String? = nil,
+            body: AttributedString? = nil,
             buttonModel: Components.Molecules.StatusView.Model.ButtonModel? = nil,
             iconTintColor: Color? = nil,
             journeyId: String? = nil,
@@ -88,7 +88,7 @@ extension Components.Organisms.StatusCardView where Content == EmptyView {
     public init(
         icon: Image,
         title: String,
-        body: String? = nil,
+        body: AttributedString? = nil,
         buttonModel: Components.Molecules.StatusView.Model.ButtonModel? = nil,
         iconTintColor: Color? = nil,
         journeyId: String? = nil,

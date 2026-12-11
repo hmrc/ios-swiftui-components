@@ -47,10 +47,10 @@ extension Components.Molecules {
                         .multilineTextAlignment(.center)
 
                     if let body = model.body {
-                        Text(body, style: .body)
+                        SwiftUI.Text(body).font(.body)
                             .frame(maxWidth: .infinity, alignment: bodyTextFrameAlignment)
                             .background(GeometryReader { actualGeometry in
-                                Text(body, style: .body)
+                                SwiftUI.Text(body).font(.body)
                                     .frame(maxWidth: .infinity)
                                     .lineLimit(2)
                                     .background(GeometryReader { twoLineGeometry in
@@ -94,7 +94,7 @@ extension Components.Molecules.StatusView {
     open class Model {
         public let icon: Image
         public let title: String
-        public let body: String?
+        public let body: AttributedString?
         public let buttonModel: ButtonModel?
         public let iconTintColor: Color?
         public let defaultTextAligment: TextAlignment?
@@ -102,7 +102,7 @@ extension Components.Molecules.StatusView {
 
         public init(icon: Image,
                     title: String,
-                    body: String? = nil,
+                    body: AttributedString? = nil,
                     buttonModel: ButtonModel? = nil,
                     iconTintColor: Color? = nil,
                     textAlignment: TextAlignment? = nil
@@ -160,7 +160,7 @@ struct StatusView_Previews: PreviewProvider {
                                 model: .init(
                                     icon: Image(systemName: "square.and.pencil"),
                                     title: "A title",
-                                    body: "A body"
+                                    body: AttributedString("A body")
                                 )
                             ).background(Color.Semantic.whiteBackground)
                             
@@ -168,7 +168,7 @@ struct StatusView_Previews: PreviewProvider {
                                 model: .init(
                                     icon: Image(systemName: "folder.circle"),
                                     title: "A very very very very very very very very very loooooooong title",
-                                    body: "A very very very very very very very very very very very very very very very very very very very loooooooong body",
+                                    body: AttributedString("A very very very very very very very very very very very very very very very very very very very loooooooong body"),
                                     iconTintColor: Color(dark: Color.Palette.DarkMode.primaryGreen, light: Color.Palette.Primary.green)
                                 )
                             ).background(Color.Semantic.whiteBackground)
@@ -177,7 +177,7 @@ struct StatusView_Previews: PreviewProvider {
                                 model: .init(
                                     icon: Image(systemName: "square.and.pencil"),
                                     title: "A title",
-                                    body: "A body",
+                                    body: AttributedString("A body"),
                                     buttonModel: .init(
                                         title: "A button title",
                                         style: .secondary(padding: .spacer12, fullWidth: false, alignment: .center),
