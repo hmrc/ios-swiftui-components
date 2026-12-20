@@ -54,7 +54,7 @@ extension Components.Molecules {
                                     .frame(maxWidth: .infinity)
                                     .lineLimit(2)
                                     .background(GeometryReader { twoLineGeometry in
-                                        Color.clear.onAppear {
+                                        Color.clear.onChange(of: actualGeometry.size) { _ in
                                             if actualGeometry.size.height > twoLineGeometry.size.height {
                                                 bodyTextAlignment = .leading
                                                 bodyTextFrameAlignment = .leading
