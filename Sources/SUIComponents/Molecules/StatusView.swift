@@ -51,19 +51,8 @@ extension Components.Molecules {
                             .frame(maxWidth: .infinity, alignment: bodyTextFrameAlignment)
                             .background(GeometryReader { actualGeometry in
                                 SwiftUI.Text(body).font(.body)
-                                    .frame(maxWidth: .infinity)
-                                    .lineLimit(2)
-                                    .background(GeometryReader { twoLineGeometry in
-                                        Color.clear.onAppear {
-                                            if actualGeometry.size.height > twoLineGeometry.size.height {
-                                                bodyTextAlignment = .leading
-                                                bodyTextFrameAlignment = .leading
-                                            } else {
-                                                bodyTextAlignment = .center
-                                                bodyTextFrameAlignment = .center
-                                            }
-                                        }
-                                    })
+                                    .frame(maxWidth: .infinity,
+                                           alignment: model.defaultTextAligment == .center ? .center : bodyTextFrameAlignment)
                                     .hidden()
                             })
                     }

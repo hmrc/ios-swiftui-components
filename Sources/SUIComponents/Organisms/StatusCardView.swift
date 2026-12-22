@@ -30,6 +30,7 @@ extension Components.Organisms {
         let icon: Image
         let title: String
         let bodyString: AttributedString?
+        let bodyTextAligment: TextAlignment?
         let buttonModel: Components.Molecules.StatusView.Model.ButtonModel?
         let iconTintColor: Color?
         let journeyId: String?
@@ -41,6 +42,7 @@ extension Components.Organisms {
             icon: Image,
             title: String,
             body: AttributedString? = nil,
+            bodyTextAligment: TextAlignment? = nil,
             buttonModel: Components.Molecules.StatusView.Model.ButtonModel? = nil,
             iconTintColor: Color? = nil,
             journeyId: String? = nil,
@@ -57,6 +59,7 @@ extension Components.Organisms {
             self.insets = insets
             self.itemSpacing = itemSpacing
             self.content = content()
+            self.bodyTextAligment = bodyTextAligment
         }
 
         public var body: some View {
@@ -69,7 +72,8 @@ extension Components.Organisms {
                             title: title,
                             body: bodyString,
                             buttonModel: buttonModel,
-                            iconTintColor: iconTintColor
+                            iconTintColor: iconTintColor,
+                            textAlignment: bodyTextAligment
                         )
                     )
                     content
@@ -89,6 +93,7 @@ extension Components.Organisms.StatusCardView where Content == EmptyView {
         icon: Image,
         title: String,
         body: AttributedString? = nil,
+        bodyTextAligment: TextAlignment? = nil,
         buttonModel: Components.Molecules.StatusView.Model.ButtonModel? = nil,
         iconTintColor: Color? = nil,
         journeyId: String? = nil,
@@ -98,6 +103,7 @@ extension Components.Organisms.StatusCardView where Content == EmptyView {
             icon: icon,
             title: title,
             body: body,
+            bodyTextAligment: bodyTextAligment,
             buttonModel: buttonModel,
             iconTintColor: iconTintColor,
             journeyId: journeyId,
