@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
+
+## [1.18.6] - 2026-12-29Z
 -Body text alignment in wrapper class to take body alignment dynamically
 
 ## [1.18.5] - 2026-12-03Z
