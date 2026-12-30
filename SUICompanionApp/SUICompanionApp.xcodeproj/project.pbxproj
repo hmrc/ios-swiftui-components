@@ -22,6 +22,7 @@
 		587A134826C4223B0005A55D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 587A134726C4223B0005A55D /* Assets.xcassets */; };
 		587A134B26C4223B0005A55D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 587A134A26C4223B0005A55D /* Preview Assets.xcassets */; };
 		587A135326C423AB0005A55D /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587A135226C423AB0005A55D /* MainView.swift */; };
+		6B2787FA30DAEA5B000A36AA /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2787F930DAEA5B000A36AA /* SceneDelegate.swift */; };
 		CAE72B5A29D5832C00A69D4C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE72B5929D5832C00A69D4C /* AppDelegate.swift */; };
 		E9DEFFDD273E5ABB005ABDDF /* ScreenshotableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DEFFDC273E5ABB005ABDDF /* ScreenshotableView.swift */; };
 		E9DEFFE2273E7072005ABDDF /* MeasurableScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DEFFE1273E7072005ABDDF /* MeasurableScrollView.swift */; };
@@ -60,6 +61,7 @@
 		587A134A26C4223B0005A55D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		587A134C26C4223B0005A55D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		587A135226C423AB0005A55D /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		6B2787F930DAEA5B000A36AA /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		CAE72B5929D5832C00A69D4C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		E9D1892D273D597900723C16 /* SUICompanionAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SUICompanionAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E9D18931273D597900723C16 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -173,6 +175,7 @@
 				587A134926C4223B0005A55D /* Preview Content */,
 				587A135226C423AB0005A55D /* MainView.swift */,
 				CAE72B5929D5832C00A69D4C /* AppDelegate.swift */,
+				6B2787F930DAEA5B000A36AA /* SceneDelegate.swift */,
 			);
 			path = SUICompanionApp;
 			sourceTree = "<group>";
@@ -343,6 +346,7 @@
 				5805644327173E3F00BD9EA6 /* ExampleView.swift in Sources */,
 				5805643D27147C0300BD9EA6 /* ExampleImages.swift in Sources */,
 				5805643627146B7C00BD9EA6 /* ExampleProtocol.swift in Sources */,
+				6B2787FA30DAEA5B000A36AA /* SceneDelegate.swift in Sources */,
 				5805644D27187AD700BD9EA6 /* ExampleAtoms.swift in Sources */,
 				587A135326C423AB0005A55D /* MainView.swift in Sources */,
 				E9DEFFE4273E7210005ABDDF /* Files.swift in Sources */,
